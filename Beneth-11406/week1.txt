@@ -1,0 +1,11 @@
+
+
+What is Software Engineering?
+
+Software engineering is the process of designing, developing, testing, and maintaining computer programs or applications. It applies engineering principles to software creation to make sure that the final product is reliable, efficient, and meets the user’s needs.
+
+Unlike simple programming, software engineering focuses on the entire software development life cycle, from understanding the problem and planning a solution to coding, testing, and updating the software over time. It also involves teamwork, project management, and the use of tools and methods that help produce high-quality software on schedule.
+
+Software engineers work on many types of systems such as mobile apps, web applications, games, and computer operating systems. Their goal is to build software that is easy to use, secure, and performs well.
+
+In summary, software engineering is important because it helps create strong, safe, and useful software that improves our daily lives and supports modern technology.
